@@ -1,16 +1,9 @@
-<<<<<<< HEAD
 This is information only for master branch
 
 and this is now merged after conflict!
 
 info after merged. Guess this will be checkpoint!
-=======
 This information only for apple branch
 
 
-
-
-
-
 This info is for cherry pick!
->>>>>>> b847b5f (cherry pick commit)
