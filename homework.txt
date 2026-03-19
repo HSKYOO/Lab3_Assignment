@@ -1,1 +1,1 @@
-This is homework assignment for week 3
+This is information only for master branch
