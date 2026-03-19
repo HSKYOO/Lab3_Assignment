@@ -1,3 +1,5 @@
 This is information only for master branch
 
 and this is now merged after conflict!
+
+info after merged. Guess this will be checkpoint!
